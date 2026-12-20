@@ -122,8 +122,9 @@ public class ConfiguratorSteps {
         browser.until("Window is still open", () -> browser.allVisible(By.id("okno")).isEmpty());
     }
 
-    @Then("the terrace is not ticked")
-    public void terraceNotTicked() {
+    @Then("the terrace cannot be ticked")
+    public void terraceNotAvailable() {
+        assertFalse(browser.visible(By.name("taras")).isEnabled(), "Terrace can be ticked although the roof has no free space");
         assertFalse(browser.visible(By.name("taras")).isSelected(), "Terrace is ticked although the roof has no free space");
     }
 }

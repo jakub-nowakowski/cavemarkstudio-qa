@@ -74,5 +74,15 @@ Feature: Closed community demo "Klika"
   Scenario: Nickname already used in the group is not accepted
     Given I open "/demo/klika/"
     When I enter the invitation code "7B-LODZ"
-    And I create a profile "Zuza"
+    And I create a profile "zuza"
     Then I still see the profile screen
+    And I see "Ktoś w klice już tak się nazywa"
+
+  @known-issue @KLIKA-12
+  Scenario: Too short code and nickname are explained
+    Given I open "/demo/klika/"
+    When I enter the invitation code "7B"
+    Then I see "Kod ma co najmniej 4 znaki."
+    When I enter the invitation code "7B-LODZ"
+    And I create a profile "A"
+    Then I see "Wpisz co najmniej 2 znaki."

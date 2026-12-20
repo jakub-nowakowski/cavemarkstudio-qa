@@ -1,7 +1,9 @@
 # Known issues
 
-All five are in demos, none of them blocks a visitor. Each has an automated scenario tagged
-`@known-issue`, which fails until the issue is fixed.
+All five are in demos, none of them blocks a visitor.
+
+**Status, 20 December 2026: fixed and retested on a local copy, not yet uploaded to the live website.**
+The scenarios keep the `@known-issue` tag, and fail against the live website, until the upload.
 
 | ID | Product | Severity | Steps | Expected | Actual | Test |
 |---|---|---|---|---|---|---|
