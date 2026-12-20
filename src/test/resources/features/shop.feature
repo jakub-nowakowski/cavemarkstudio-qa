@@ -153,7 +153,7 @@ Feature: Shop demo PULSAR
     When I open "/sklep/pulsar/produkt.html?id=unknown"
     Then the main heading contains "Nie ma takiego produktu"
 
-  @known-issue @BUG-01 @SHOP-16
+  @BUG-01 @SHOP-16
   Scenario: Name made of spaces only is rejected
     Given the cart holds "pulsar-shaker"
     And I go to the order form

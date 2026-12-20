@@ -35,7 +35,7 @@ Feature: Nursery website demo "Bąbelik"
     Then I see "To demo: wiadomość nie została wysłana"
     And the address path is "/demo/babelik/"
 
-  @known-issue @BUG-03 @BABEL-04
+  @BUG-03 @BABEL-04
   Scenario: Empty contact form is not accepted
     Given I open "/demo/babelik/"
     When I click "Wyślij wiadomość"

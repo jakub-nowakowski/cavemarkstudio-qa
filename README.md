@@ -15,7 +15,7 @@ Manual and automated tests of [cavemarkstudio.com](https://cavemarkstudio.com) a
 | Rumianek (mobile app) | `mobile-app.feature` | first start, search, cart, order, accessibility, emergency screen |
 
 - Manual test cases (in Polish): [manual/TESTY-MANUALNE.md](manual/TESTY-MANUALNE.md)
-- Known issues: [manual/BUGS.md](manual/BUGS.md)
+- Bug log: [manual/BUGS.md](manual/BUGS.md)
 - Last run: [manual/TEST-REPORT.md](manual/TEST-REPORT.md)
 
 A manual case and its automated scenario share one number, e.g. `SHOP-10` and `@SHOP-10`.

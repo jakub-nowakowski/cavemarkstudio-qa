@@ -55,7 +55,7 @@ Wynik zapisuj jako PASS / FAIL / BLOCKED z datą, przeglądarką i rozmiarem ekr
 | SHOP-13 | P1 | tak | Złóż poprawne zamówienie. | Podziękowanie z numerem i właściwą kwotą, pusty koszyk. |
 | SHOP-14 | P2 | tak | Przy pustym koszyku otwórz adres zamówienia. | Przekierowanie do koszyka. |
 | SHOP-15 | P3 | tak | Otwórz produkt z nieznanym `id`. | „Nie ma takiego produktu” i przycisk powrotu. |
-| SHOP-16 | P3 | tak | W polu imienia wpisz same spacje i zamów. | Formularz nie przyjmuje zamówienia. **BUG-01: naprawione, czeka na wgranie na serwer.** |
+| SHOP-16 | P3 | tak | W polu imienia wpisz same spacje i zamów. | Formularz nie przyjmuje zamówienia. (BUG-01, naprawione 20-12-2026) |
 | SHOP-17 | P2 | nie | Porównaj wygląd serii PULSAR, MNIAM FIT i MAGMA MIX. | Każda ma własny styl, tekst jest czytelny. |
 | SHOP-18 | P2 | nie | Otwórz koszyk w dwóch kartach, w jednej usuń produkt, w drugiej zmień jego ilość. | Koszyk nie psuje się i nie pokazuje błędnej sumy. |
 
@@ -72,9 +72,9 @@ Wynik zapisuj jako PASS / FAIL / BLOCKED z datą, przeglądarką i rozmiarem ekr
 | KLIKA-07 | P2 | tak | Wyzwanie → „Mam to!” dwa razy. | 13 z 22, drugie kliknięcie nic nie zmienia. |
 | KLIKA-08 | P1 | tak | Otwórz wszystkie zakładki. | Każda pokazuje swoją treść. |
 | KLIKA-09 | P3 | tak | Profil → zapisz puste „O mnie”, potem wypełnione. | Najpierw prośba o zdanie, potem „Zapisane”. |
-| KLIKA-10 | P3 | tak | Załóż profil „Zuza” (taka osoba już jest). | Pseudonim nie jest przyjęty. **BUG-02: naprawione, czeka na wgranie na serwer.** |
+| KLIKA-10 | P3 | tak | Załóż profil „Zuza” (taka osoba już jest). | Pseudonim nie jest przyjęty. (BUG-02, naprawione 20-12-2026) |
 | KLIKA-11 | P2 | nie | Wybierz kolor i naklejkę przy zakładaniu profilu, potem otwórz Profil. | Awatar ma wybrany kolor, obok pseudonimu jest naklejka. |
-| KLIKA-12 | P2 | tak | Wpisz za krótki kod, potem za krótki pseudonim. | Komunikat mówi, ile znaków trzeba. **Naprawione, czeka na wgranie na serwer.** |
+| KLIKA-12 | P2 | tak | Wpisz za krótki kod, potem za krótki pseudonim. | Komunikat mówi, ile znaków trzeba. |
 | KLIKA-13 | P2 | nie | Odśwież stronę po dodaniu wpisu. | Demo zaczyna od nowa, nic nie zostało zapisane. |
 
 ## 5. Bąbelik: strona żłobka (BABEL)
@@ -84,7 +84,7 @@ Wynik zapisuj jako PASS / FAIL / BLOCKED z datą, przeglądarką i rozmiarem ekr
 | BABEL-01 | P1 | tak | Otwórz demo i przejrzyj stronę. | 8 punktów dnia (6:30–17:30), 3 aktualności, 3 wydarzenia, 4 grupy, wszystkie ilustracje. |
 | BABEL-02 | P1 | tak | Klikaj menu oraz „Zapisz dziecko” i „Umów się na wizytę”. | Strona przewija się do właściwej sekcji. |
 | BABEL-03 | P1 | tak | Wypełnij formularz zmyślonymi danymi i wyślij. | „To demo: wiadomość nie została wysłana”. |
-| BABEL-04 | P2 | tak | Wyślij pusty formularz bez zgody. | Formularz prosi o uzupełnienie. **BUG-03: naprawione, czeka na wgranie na serwer.** |
+| BABEL-04 | P2 | tak | Wyślij pusty formularz bez zgody. | Formularz prosi o uzupełnienie. (BUG-03, naprawione 20-12-2026) |
 | BABEL-05 | P1 | nie | Wyślij formularz z otwartą zakładką Sieć (F12). | Żadne żądanie z danymi nie wychodzi. |
 | BABEL-06 | P3 | nie | Kliknij „Czytaj dalej” i „Dodaj do kalendarza”. | Jest jasne, że w demie te linki nie mają dalszej treści. |
 | BABEL-07 | P2 | nie | Oceń czytelność tekstu na ciemnym tle, też na telefonie. | Tekst czyta się bez wysiłku. |
@@ -98,8 +98,8 @@ Wynik zapisuj jako PASS / FAIL / BLOCKED z datą, przeglądarką i rozmiarem ekr
 | BOX-03 | P2 | tak | 3 moduły na parterze i 3 na piętrze, potem zmniejsz parter do 1. | Piętro samo spada do 1. |
 | BOX-04 | P1 | tak | Zmień liczbę modułów. | Rysunek od razu się zmienia. |
 | BOX-05 | P1 | tak | Zestaw Biuro + LED → „Wyślij zapytanie” → „Zamknij”. | Okno powtarza wybór i cenę 49 200 zł, mówi, że to demo, zamyka się. |
-| BOX-06 | P3 | tak | Zaznacz taras, potem ustaw 1 moduł na parterze i 1 na piętrze. | Taras sam się odznacza i nie da się go zaznaczyć, bo brakuje miejsca. **BUG-04: naprawione, czeka na wgranie na serwer.** |
-| BOX-07 | P3 | tak | Spójrz na powierzchnię pod rysunkiem. | Zapis „m²”. **BUG-05: naprawione, czeka na wgranie na serwer.** |
+| BOX-06 | P3 | tak | Zaznacz taras, potem ustaw 1 moduł na parterze i 1 na piętrze. | Taras sam się odznacza i nie da się go zaznaczyć, bo brakuje miejsca. (BUG-04, naprawione 20-12-2026) |
+| BOX-07 | P3 | tak | Spójrz na powierzchnię pod rysunkiem. | Zapis „m²”. (BUG-05, naprawione 20-12-2026) |
 | BOX-08 | P2 | nie | Przejrzyj 6 kolorów i 4 fronty na różnych rozmiarach. | Rysunek wygląda poprawnie: nic się nie nakłada, front pasuje do opisu. |
 
 ## 7. Rumianek: aplikacja (RUM)

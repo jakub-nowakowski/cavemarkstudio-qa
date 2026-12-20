@@ -60,14 +60,14 @@ Feature: Product configurator demo "BOXWERK"
     When I close the enquiry window
     Then the enquiry window is closed
 
-  @known-issue @BUG-04 @BOX-06
+  @BUG-04 @BOX-06
   Scenario: Terrace cannot stay ticked when the roof has no free space
     Given I open "/demo/kontenery/"
     When I tick the extra "taras"
     And I set the upper floor to 1 module
     Then the terrace cannot be ticked
 
-  @known-issue @BUG-05 @BOX-07
+  @BUG-05 @BOX-07
   Scenario: Square metres are written with a small letter
     When I open "/demo/kontenery/"
     Then the area is written as "14,6 m²"

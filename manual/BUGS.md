@@ -1,9 +1,7 @@
-# Known issues
+# Bug log
 
-All five are in demos, none of them blocks a visitor.
-
-**Status, 20 December 2026: fixed and retested on a local copy, not yet uploaded to the live website.**
-The scenarios keep the `@known-issue` tag, and fail against the live website, until the upload.
+**Open bugs: none.** The five bugs below were found, fixed and retested on the live website on 20 December 2026.
+Their scenarios stay in the regression suite, tagged with the bug number.
 
 | ID | Product | Severity | Steps | Expected | Actual | Test |
 |---|---|---|---|---|---|---|

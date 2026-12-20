@@ -70,7 +70,7 @@ Feature: Closed community demo "Klika"
     When I save the profile note "Lubię szukać błędów"
     Then I see "Zapisane (w demo tylko do odświeżenia strony)."
 
-  @known-issue @BUG-02 @KLIKA-10
+  @BUG-02 @KLIKA-10
   Scenario: Nickname already used in the group is not accepted
     Given I open "/demo/klika/"
     When I enter the invitation code "7B-LODZ"
@@ -78,7 +78,7 @@ Feature: Closed community demo "Klika"
     Then I still see the profile screen
     And I see "Ktoś w klice już tak się nazywa"
 
-  @known-issue @KLIKA-12
+  @KLIKA-12
   Scenario: Too short code and nickname are explained
     Given I open "/demo/klika/"
     When I enter the invitation code "7B"
