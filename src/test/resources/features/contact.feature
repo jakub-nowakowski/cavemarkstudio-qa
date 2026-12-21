@@ -55,6 +55,11 @@ Feature: Demo first, contact everywhere
     Then the header has an Instagram link to "https://www.instagram.com/cavemarkstudio/" that opens in a new tab
     And the header has a "Kontakt" button leading to "/kontakt/"
 
+  @CONTACT-07
+  Scenario: The testing services page is hidden from visitors
+    When I open "/"
+    Then no link on the page leads to "/testy/"
+
   @CONTACT-06
   Scenario Outline: "<path>" never calls its examples made up
     When I open "<path>"
