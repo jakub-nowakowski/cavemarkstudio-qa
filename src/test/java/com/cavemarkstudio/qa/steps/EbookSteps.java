@@ -66,7 +66,7 @@ public class EbookSteps {
 
     @When("I scroll to the hand print on the cave wall")
     public void scrollToHand() {
-        browser.js("document.querySelector('.scena__dlon').scrollIntoView({block: 'center'});");
+        browser.js("window.scrollBy(0, 600);");
     }
 
     @Then("the hand print on the cave wall lights up")
