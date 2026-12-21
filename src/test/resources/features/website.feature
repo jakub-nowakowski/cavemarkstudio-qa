@@ -43,12 +43,17 @@ Feature: CaveMarkStudio website
 
     Examples:
       | tile                        | path             |
-      | Blog                        | /blog/           |
-      | Sklep internetowy           | /sklep/          |
-      | Aplikacja mobilna           | /aplikacja/      |
+      | Blog                        | /blog/dziennik-olivii/ |
+      | Sklep internetowy           | /sklep/pulsar/   |
       | Mini media społecznościowe  | /demo/klika/     |
       | Strona żłobka lub przedszkola | /demo/babelik/ |
       | Konfigurator produktu       | /demo/kontenery/ |
+
+  @WEB-10
+  Scenario: Every portfolio tile is marked as a working demo and the app demo opens in a new tab
+    When I open "/"
+    Then all 6 portfolio tiles say "Działające demo"
+    And the portfolio tile "Aplikacja mobilna" opens "https://jakub-nowakowski.github.io/rumianek-demo/" in a new tab
 
   @WEB-04
   Scenario: Contact address is the same in the contact section and in the footer

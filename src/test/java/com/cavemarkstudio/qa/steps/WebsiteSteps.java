@@ -108,6 +108,22 @@ public class WebsiteSteps {
         browser.click(By.xpath("//section[@id='realizacje']//a[.//h3[normalize-space()='" + tile + "']]"));
     }
 
+    @Then("all {int} portfolio tiles say {string}")
+    public void portfolioBadges(int count, String badge) {
+        List<WebElement> tiles = browser.driver().findElements(By.cssSelector("#realizacje a.kafel"));
+        assertEquals(count, tiles.size());
+        for (WebElement tile : tiles) {
+            assertEquals(badge, Browser.clean(tile.findElement(By.cssSelector(".kafel__znacznik")).getAttribute("textContent")));
+        }
+    }
+
+    @Then("the portfolio tile {string} opens {string} in a new tab")
+    public void externalTile(String tile, String url) {
+        WebElement link = browser.visible(By.xpath("//section[@id='realizacje']//a[.//h3[normalize-space()='" + tile + "']]"));
+        assertEquals(url, link.getAttribute("href"));
+        assertEquals("_blank", link.getAttribute("target"));
+    }
+
     @Then("the contact section and the footer link to the same e-mail address")
     public void sameContact() {
         String contact = browser.visible(By.cssSelector("#kontakt a[href^='mailto:']")).getAttribute("href");
