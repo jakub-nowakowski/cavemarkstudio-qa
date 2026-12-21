@@ -51,9 +51,10 @@ Feature: Demo first, contact everywhere
     Then the form says "Wpisz imię." and nothing is sent
 
   @CONTACT-05
-  Scenario: The header links to the studio's Instagram
+  Scenario: The header links to the studio's Instagram and to the contact form
     When I open "/"
     Then the header has an Instagram link to "https://www.instagram.com/cavemarkstudio/" that opens in a new tab
+    And the header has a "Kontakt" button leading to "/kontakt/"
 
   @CONTACT-06
   Scenario Outline: "<path>" never calls its examples made up

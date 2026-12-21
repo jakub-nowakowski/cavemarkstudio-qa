@@ -96,6 +96,13 @@ public class ContactSteps {
         assertFalse(link.getAttribute("aria-label").isBlank());
     }
 
+    @Then("the header has a {string} button leading to {string}")
+    public void headerContact(String label, String path) {
+        WebElement link = browser.visible(By.cssSelector("header a.kontakt-link"));
+        assertEquals(label, Browser.clean(link.getText()));
+        assertEquals(absolute(path), link.getAttribute("href"));
+    }
+
     @Then("the page does not contain the word {string}")
     public void noWord(String word) {
         browser.visible(By.tagName("body"));
