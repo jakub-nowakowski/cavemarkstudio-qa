@@ -121,8 +121,13 @@ public class Browser {
 
     /** Phone-sized viewport with touch, applied before the page loads. */
     public void usePhone() {
+        usePhone(390);
+    }
+
+    /** Same, for a phone of the given width. */
+    public void usePhone(int width) {
         driver().executeCdpCommand("Emulation.setDeviceMetricsOverride",
-                Map.of("width", 390, "height", 844, "deviceScaleFactor", 1, "mobile", true));
+                Map.of("width", width, "height", 844, "deviceScaleFactor", 1, "mobile", true));
         driver().executeCdpCommand("Emulation.setTouchEmulationEnabled", Map.of("enabled", true));
     }
 

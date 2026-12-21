@@ -108,6 +108,21 @@ Feature: CaveMarkStudio website
       | /demo/babelik/                    |
       | /demo/kontenery/                  |
 
+  @mobile @WEB-11
+  Scenario Outline: The header fits a phone <width> pixels wide
+    Given I use a phone <width> pixels wide
+    When I open "/"
+    Then the menu button and the page fit in <width> pixels
+
+    Examples:
+      | width |
+      | 320   |
+      | 360   |
+      | 375   |
+      | 390   |
+      | 430   |
+      | 480   |
+
   @WEB-09
   Scenario: The hand print on the cave wall comes alive when I scroll
     Given I open "/"

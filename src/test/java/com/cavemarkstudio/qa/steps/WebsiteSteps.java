@@ -184,6 +184,21 @@ public class WebsiteSteps {
         browser.visible(MENU);
     }
 
+    @Given("I use a phone {int} pixels wide")
+    public void usePhoneOfWidth(int width) {
+        browser.usePhone(width);
+    }
+
+    /** The layout viewport grows with overflowing content on phones, so compare with the real screen width. */
+    @Then("the menu button and the page fit in {int} pixels")
+    public void headerFits(int width) {
+        browser.visible(By.cssSelector(".menu-przycisk"));
+        long right = ((Number) browser.js("return Math.ceil(document.querySelector('.menu-przycisk').getBoundingClientRect().right)")).longValue();
+        long page = ((Number) browser.js("return document.documentElement.scrollWidth")).longValue();
+        assertTrue(right <= width, "menu button ends at " + right + " px");
+        assertTrue(page <= width, "page is " + page + " px wide");
+    }
+
     @Then("the page does not scroll sideways")
     public void noSidewaysScroll() {
         browser.visible(By.tagName("h1"));
