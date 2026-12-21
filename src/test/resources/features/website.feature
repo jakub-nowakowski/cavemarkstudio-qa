@@ -11,7 +11,7 @@ Feature: CaveMarkStudio website
 
     Examples:
       | path                    | heading                      |
-      | /                       | Robimy rzeczy do internetu   |
+      | /                       | Więcej klientów w sieci      |
       | /blog/                  | Mały blog dla Ciebie         |
       | /sklep/                 | Mały sklep, duża wygoda      |
       | /aplikacja/             | Aplikacja szyta na miarę     |
@@ -104,3 +104,9 @@ Feature: CaveMarkStudio website
       | /demo/klika/                      |
       | /demo/babelik/                    |
       | /demo/kontenery/                  |
+
+  @WEB-09
+  Scenario: The hand print on the cave wall comes alive when I scroll
+    Given I open "/"
+    When I scroll to the hand print on the cave wall
+    Then the hand print on the cave wall lights up

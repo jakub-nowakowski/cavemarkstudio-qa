@@ -14,17 +14,27 @@ Wynik zapisuj jako PASS / FAIL / BLOCKED z datą, przeglądarką i rozmiarem ekr
 |---|---|---|---|---|
 | WEB-01 | P1 | tak | Otwórz po kolei: Start, Blog, Sklep, Aplikacja, Testy, Profil na nowo, E-booki, Regulamin, Polityka prywatności. | Każda strona ma swój nagłówek i wszystkie obrazy, konsola (F12) nie pokazuje błędów. |
 | WEB-02 | P1 | tak | Na stronie głównej klikaj kolejne pozycje menu. | Otwiera się właściwa strona, a jej pozycja w menu jest wyróżniona. |
-| WEB-03 | P1 | tak | W sekcji „Co robimy” otwórz każdy z 6 kafli. | Kafel prowadzi do swojego przykładu. |
+| WEB-03 | P1 | tak | W sekcji „Portfolio” otwórz każdy z 6 kafli. | Kafel prowadzi do swojego przykładu. |
 | WEB-04 | P2 | tak | Porównaj adres e-mail w sekcji Kontakt i w stopce. | Oba adresy są takie same. |
 | WEB-05 | P1 | tak | Przeklikaj linki wewnętrzne na stronach z WEB-01. | Żaden link nie prowadzi do strony błędu. |
 | WEB-06 | P2 | tak | Wpisz adres, którego nie ma, np. `/nie-ma-takiej/`. | Strona „Tu nic nie ma” z przyciskiem powrotu, serwer zwraca 404. |
 | WEB-07 | P1 | tak | Na telefonie dotknij „Menu” dwa razy. | Menu otwiera się i zamyka. |
 | WEB-08 | P2 | tak | Otwórz strony i dema na ekranie 390 × 844. | Nic nie wystaje, strona nie przewija się w bok. |
+| WEB-09 | P2 | tak | Na stronie głównej przewiń w dół, aż świecący odcisk dłoni na ścianie jaskini znajdzie się na środku ekranu. | Dłoń rośnie, obraca się lekko i świeci, wokół niej lecą iskry. Przy ograniczeniu ruchu w systemie dłoń stoi nieruchomo. |
 | WEB-09 | P2 | nie | Na stronie głównej powoli przewijaj w dół i w górę. | Znak 3D obraca się płynnie i nie zasłania tekstu ani przycisków. |
 | WEB-10 | P3 | nie | W systemie włącz ograniczenie animacji i odśwież stronę główną. | Znak jest nieruchomy, strona działa normalnie. |
 | WEB-11 | P2 | nie | Przejdź stronę główną samym klawiszem Tab, linki otwieraj Enterem. | Zawsze widać, który element jest zaznaczony; kolejność jest logiczna. |
 | WEB-12 | P2 | nie | Powiększ stronę w przeglądarce do 200%. | Tekst się nie nakłada, menu i przyciski są dostępne. |
 | WEB-13 | P2 | nie | Kliknij adres e-mail w Kontakcie. | Otwiera się program pocztowy z właściwym adresem. |
+
+## 1a. E-booki w sprzedaży (EBOOK)
+
+| ID | Prio | Auto | Kroki | Oczekiwany wynik |
+|---|---|---|---|---|
+| EBOOK-01 | P1 | tak | Na stronie `/e-booki/` sprawdź przycisk „Kup” przy każdym e-booku. | Przycisk pokazuje cenę ze sklepu Naffy i otwiera w nowej karcie właściwy produkt. |
+| EBOOK-02 | P1 | tak | Kliknij „Kup komplet za 59 zł”. | Otwiera się komplet trzech e-booków w Naffy. |
+| EBOOK-03 | P1 | tak | Kliknij „Zajrzyj do środka” i przejdź strzałkami (także klawiaturą) do końca. | Pięć stron podglądu: strona tytułowa, spis treści, wstęp i dwie strony ze środka, potem „Dalsza część po zakupie” z przyciskiem kupna. Esc zamyka okno. |
+| EBOOK-04 | P2 | nie | Porównaj ceny na stronie z cenami w sklepie Naffy. | Ceny są takie same. Po każdej zmianie ceny w Naffy trzeba poprawić stronę. |
 
 ## 2. Blog: Dziennik Olivii (BLOG)
 
