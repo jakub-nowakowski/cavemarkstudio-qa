@@ -12,7 +12,7 @@ Wynik zapisuj jako PASS / FAIL / BLOCKED z datą, przeglądarką i rozmiarem ekr
 
 | ID | Prio | Auto | Kroki | Oczekiwany wynik |
 |---|---|---|---|---|
-| WEB-01 | P1 | tak | Otwórz po kolei: Start, Blog, Sklep, Aplikacja, Testy, Profil na nowo, E-booki, Regulamin, Polityka prywatności. | Każda strona ma swój nagłówek i wszystkie obrazy, konsola (F12) nie pokazuje błędów. |
+| WEB-01 | P1 | tak | Otwórz po kolei: Start, Blog, Sklep, Aplikacja, Profil na nowo, Kontakt, E-booki, Regulamin, Polityka prywatności. | Każda strona ma swój nagłówek i wszystkie obrazy, konsola (F12) nie pokazuje błędów. |
 | WEB-02 | P1 | tak | Na stronie głównej klikaj kolejne pozycje menu. | Otwiera się właściwa strona, a jej pozycja w menu jest wyróżniona. |
 | WEB-03 | P1 | tak | W sekcji „Portfolio” otwórz każdy z 6 kafli. | Kafel prowadzi do swojego przykładu. |
 | WEB-04 | P2 | tak | Porównaj adres e-mail w sekcji Kontakt i w stopce. | Oba adresy są takie same. |
@@ -141,3 +141,4 @@ Najlepiej na prawdziwym telefonie z Androidem i iPhonie. Demo otwórz ze strony 
 | CONTACT-05 | Kliknij ikonę Instagrama w nagłówku | Profil CaveMarkStudio otwiera się w nowej karcie |
 | CONTACT-06 | Przeszukaj strony i dema | Nigdzie nie ma słowa „zmyślona”; przykłady opisuje słowo „przykładowa” |
 | CONTACT-07 | Wyślij formularz 4 razy w ciągu kwadransa | Czwarta próba: prośba o odczekanie (ochrona przed spamem) |
+| CONTACT-08 | Przejrzyj menu, stronę główną i stopkę | Nigdzie nie ma zakładki ani kafla „Testy” (podstrona schowana 21-12-2026) |

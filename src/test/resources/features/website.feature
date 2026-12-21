@@ -15,7 +15,6 @@ Feature: CaveMarkStudio website
       | /blog/                  | Mały blog dla Ciebie         |
       | /sklep/                 | Mały sklep, duża wygoda      |
       | /aplikacja/             | Aplikacja szyta na miarę     |
-      | /testy/                 | Sprawdzamy, czy Twoja strona |
       | /social-media/          | Profil na nowo               |
       | /e-booki/               | Pieniądze i święta           |
       | /regulamin/             | Regulamin                    |
@@ -34,7 +33,6 @@ Feature: CaveMarkStudio website
       | Blog           | /blog/         |
       | Sklep          | /sklep/        |
       | Aplikacja      | /aplikacja/    |
-      | Testy          | /testy/        |
       | Profil na nowo | /social-media/ |
 
   @WEB-03
@@ -64,7 +62,6 @@ Feature: CaveMarkStudio website
       | /blog/         |
       | /sklep/        |
       | /aplikacja/    |
-      | /testy/        |
       | /social-media/ |
       | /e-booki/      |
       | /kontakt/      |
@@ -97,7 +94,6 @@ Feature: CaveMarkStudio website
       | /blog/                            |
       | /sklep/                           |
       | /aplikacja/                       |
-      | /testy/                           |
       | /social-media/                    |
       | /e-booki/                         |
       | /blog/dziennik-olivii/            |

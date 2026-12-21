@@ -27,7 +27,6 @@ Feature: Demo first, contact everywhere
       | /sklep/        | Potrzebujesz takiego sklepu?    | sklep     |
       | /blog/         | Potrzebujesz takiego bloga?     | blog      |
       | /aplikacja/    | Potrzebujesz takiej aplikacji?  | aplikacja |
-      | /testy/        | Potrzebujesz takich testów?     | testy     |
       | /social-media/ | Potrzebujesz takiego profilu?   | profil    |
 
   @CONTACT-03

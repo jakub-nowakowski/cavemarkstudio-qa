@@ -103,6 +103,12 @@ public class ContactSteps {
         assertEquals(absolute(path), link.getAttribute("href"));
     }
 
+    @Then("no link on the page leads to {string}")
+    public void noLink(String path) {
+        browser.visible(By.tagName("footer"));
+        assertTrue(browser.driver().findElements(By.cssSelector("a[href*='" + path + "']")).isEmpty(), "Found a link to " + path);
+    }
+
     @Then("the page does not contain the word {string}")
     public void noWord(String word) {
         browser.visible(By.tagName("body"));
