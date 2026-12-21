@@ -76,3 +76,11 @@ Feature: Demo first, contact everywhere
       | /demo/klika/           |
       | /demo/babelik/         |
       | /demo/kontenery/       |
+
+  @CONTACT-08
+  Scenario: The home page explains the offer and lets me write without leaving it
+    When I open "/"
+    Then the home page has the sections "Czego potrzebuje Twój biznes?, Nie musisz wierzyć nam na słowo. Zobacz, co potrafimy., Od pomysłu do gotowego projektu., Masz pomysł? Zacznijmy od rozmowy."
+    And the home page contact section has the contact form
+    When I send the empty contact form
+    Then the form says "Wpisz imię." and nothing is sent

@@ -109,6 +109,19 @@ public class ContactSteps {
         assertTrue(browser.driver().findElements(By.cssSelector("a[href*='" + path + "']")).isEmpty(), "Found a link to " + path);
     }
 
+    @Then("the home page has the sections {string}")
+    public void homeSections(String headings) {
+        for (String h : headings.split(", (?=[A-ZŻŹĆŃÓŁŚ])")) {
+            browser.visible(By.xpath("//main//h2[normalize-space()=\"" + h.trim() + "\"]"));
+        }
+    }
+
+    @Then("the home page contact section has the contact form")
+    public void homeForm() {
+        browser.visible(By.cssSelector("#kontakt form#formularz"));
+        assertEquals("mailto:hello@cavemarkstudio.com", browser.visible(By.cssSelector("#kontakt a[href^='mailto:']")).getAttribute("href"));
+    }
+
     @Then("the page does not contain the word {string}")
     public void noWord(String word) {
         browser.visible(By.tagName("body"));

@@ -105,7 +105,7 @@ public class WebsiteSteps {
 
     @When("I open the offer tile {string}")
     public void openTile(String tile) {
-        browser.click(By.xpath("//section[@id='oferta']//a[.//h3[normalize-space()='" + tile + "']]"));
+        browser.click(By.xpath("//section[@id='realizacje']//a[.//h3[normalize-space()='" + tile + "']]"));
     }
 
     @Then("the contact section and the footer link to the same e-mail address")

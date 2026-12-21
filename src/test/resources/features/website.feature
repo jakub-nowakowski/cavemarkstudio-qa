@@ -11,7 +11,7 @@ Feature: CaveMarkStudio website
 
     Examples:
       | path                    | heading                      |
-      | /                       | Więcej klientów w sieci      |
+      | /                       | Masz pomysł na biznes        |
       | /blog/                  | Mały blog dla Ciebie         |
       | /sklep/                 | Mały sklep, duża wygoda      |
       | /aplikacja/             | Aplikacja szyta na miarę     |
