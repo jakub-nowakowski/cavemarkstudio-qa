@@ -20,6 +20,7 @@ Feature: CaveMarkStudio website
       | /e-booki/               | Pieniądze i święta           |
       | /regulamin/             | Regulamin                    |
       | /polityka-prywatnosci/  | Polityka prywatności         |
+      | /kontakt/               | Napisz do nas                |
 
   @smoke @WEB-02
   Scenario Outline: Main menu leads to "<item>"
@@ -66,6 +67,7 @@ Feature: CaveMarkStudio website
       | /testy/        |
       | /social-media/ |
       | /e-booki/      |
+      | /kontakt/      |
 
   @live-only @WEB-06
   Scenario: Unknown address shows the studio's own 404 page

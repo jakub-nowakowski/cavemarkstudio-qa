@@ -129,3 +129,15 @@ Najlepiej na prawdziwym telefonie z Androidem i iPhonie. Demo otwórz ze strony 
 | RUM-09 | P1 | nie | Na karcie produktu „Przeczytaj na głos”, potem „Zatrzymaj czytanie”. | Głos jest wyraźny i od razu cichnie. |
 | RUM-10 | P2 | nie | Odmów dostępu do mikrofonu i szukaj dalej. | Aplikacja działa, można pisać. |
 | RUM-11 | P2 | nie | Poproś osobę 65+ o kupienie witaminy C bez podpowiedzi. | Osoba kończy zakup sama; zapisz, gdzie się zawahała. |
+
+## 1b. Demo na górze i kontakt (CONTACT)
+
+| ID | Kroki | Oczekiwany wynik |
+|---|---|---|
+| CONTACT-01 | Otwórz /sklep/, /blog/, /aplikacja/ na komputerze i telefonie | Bez przewijania widać napis „Tu sprawdź, jak działa:” i duży przycisk demo; opis rozwija się dopiero po „Czytaj więcej i sprawdź specyfikację” |
+| CONTACT-02 | Na każdej podstronie oferty znajdź pytanie „Potrzebujesz takiego…?” | Jest adres hello@cavemarkstudio.com i przycisk „Napisz do nas” prowadzący do formularza z wybranym tematem |
+| CONTACT-03 | Otwórz każde demo | W pasku demo jest link „Napisz do nas”, w lewym dolnym rogu przypinka; po zamknięciu × przypinka nie wraca do końca wizyty |
+| CONTACT-04 | Wyślij pusty formularz /kontakt/, potem poprawny | Pusty: komunikat przy pierwszym brakującym polu. Poprawny (tylko na serwerze): „Dziękujemy! Wiadomość dotarła.” i mail na skrzynce, odpowiedź trafia do nadawcy |
+| CONTACT-05 | Kliknij ikonę Instagrama w nagłówku | Profil CaveMarkStudio otwiera się w nowej karcie |
+| CONTACT-06 | Przeszukaj strony i dema | Nigdzie nie ma słowa „zmyślona”; przykłady opisuje słowo „przykładowa” |
+| CONTACT-07 | Wyślij formularz 4 razy w ciągu kwadransa | Czwarta próba: prośba o odczekanie (ochrona przed spamem) |
