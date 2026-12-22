@@ -149,7 +149,7 @@ Najlepiej na prawdziwym telefonie z Androidem i iPhonie. Demo otwórz ze strony 
 |---|---|---|---|---|
 | LEG-01 | P1 | tak | Otwórz /regulamin/ | Jest adres do korespondencji, zapis o zgodzie z art. 38 ust. 1 pkt 13, wzór formularza odstąpienia i zdanie, że brak odpowiedzi na reklamację w 14 dni oznacza jej uznanie |
 | LEG-02 | P1 | tak | Otwórz /polityka-prywatnosci/ | Jest adres do korespondencji, punkt „Czy musisz podać dane” i informacja, że skrypt Google wczytuje się dopiero po kliknięciu |
-| LEG-03 | P1 | tak | Otwórz /, /e-booki/, /kontakt/, /panel/, /kalkulator/ i w narzędziach programisty sprawdź zakładkę Sieć | Brak zapytań do fonts.googleapis.com i accounts.google.com przed jakimkolwiek kliknięciem |
+| LEG-03 | P1 | tak | Otwórz /, /e-booki/, /kontakt/, /panel/, /kalkulator/, /demo/babelik/ i w narzędziach programisty sprawdź zakładkę Sieć | Brak zapytań do fonts.googleapis.com i accounts.google.com przed jakimkolwiek kliknięciem |
 | LEG-04 | P2 | tak | Panel: „Zarejestruj się” | Nad przyciskiem jest zdanie „Zakładając konto, akceptujesz Regulamin” z linkiem |
 | LEG-05 | P2 | tak | Panel: kliknij „Zaloguj się przez Google” | Dopiero teraz wczytuje się logowanie Google i pojawia się niebieski przycisk Google |
 | LEG-06 | P3 | tak | Otwórz /kontakt/ | Przy polu wyboru jest „Wiem, że moje dane posłużą tylko do odpowiedzi…”, nie ma „Zgadzam się…” |

@@ -30,6 +30,7 @@ Feature: Legal and privacy basics
       | /kontakt/    |
       | /panel/      |
       | /kalkulator/ |
+      | /demo/babelik/ |
 
   @LEG-04
   Scenario: Creating an account shows the terms
