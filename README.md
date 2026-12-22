@@ -13,6 +13,7 @@ Manual and automated tests of [cavemarkstudio.com](https://cavemarkstudio.com) a
 | Bąbelik (nursery) | `nursery.feature` | content, navigation, contact form |
 | BOXWERK (configurator) | `configurator.feature` | price, area, lead time, drawing, enquiry |
 | Rumianek (mobile app) | `mobile-app.feature` | first start, search, cart, order, accessibility, emergency screen |
+| Legal and privacy | `legal.feature` | terms, privacy policy, no Google requests before a click, security headers, HTTPS |
 
 - Manual test cases (in Polish): [manual/TESTY-MANUALNE.md](manual/TESTY-MANUALNE.md)
 - Bug log: [manual/BUGS.md](manual/BUGS.md)

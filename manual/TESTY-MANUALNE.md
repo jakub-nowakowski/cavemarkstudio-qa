@@ -142,3 +142,19 @@ Najlepiej na prawdziwym telefonie z Androidem i iPhonie. Demo otwórz ze strony 
 | CONTACT-06 | Przeszukaj strony i dema | Nigdzie nie ma słowa „zmyślona”; przykłady opisuje słowo „przykładowa” |
 | CONTACT-07 | Wyślij formularz 4 razy w ciągu kwadransa | Czwarta próba: prośba o odczekanie (ochrona przed spamem) |
 | CONTACT-08 | Przejrzyj menu, stronę główną i stopkę | Nigdzie nie ma zakładki ani kafla „Testy” (podstrona schowana 21-12-2026) |
+
+## 1c. Prawo, prywatność i bezpieczeństwo (LEG)
+
+| ID | Prio | Auto | Kroki | Oczekiwany wynik |
+|---|---|---|---|---|
+| LEG-01 | P1 | tak | Otwórz /regulamin/ | Jest adres do korespondencji, zapis o zgodzie z art. 38 ust. 1 pkt 13, wzór formularza odstąpienia i zdanie, że brak odpowiedzi na reklamację w 14 dni oznacza jej uznanie |
+| LEG-02 | P1 | tak | Otwórz /polityka-prywatnosci/ | Jest adres do korespondencji, punkt „Czy musisz podać dane” i informacja, że skrypt Google wczytuje się dopiero po kliknięciu |
+| LEG-03 | P1 | tak | Otwórz /, /e-booki/, /kontakt/, /panel/, /kalkulator/ i w narzędziach programisty sprawdź zakładkę Sieć | Brak zapytań do fonts.googleapis.com i accounts.google.com przed jakimkolwiek kliknięciem |
+| LEG-04 | P2 | tak | Panel: „Zarejestruj się” | Nad przyciskiem jest zdanie „Zakładając konto, akceptujesz Regulamin” z linkiem |
+| LEG-05 | P2 | tak | Panel: kliknij „Zaloguj się przez Google” | Dopiero teraz wczytuje się logowanie Google i pojawia się niebieski przycisk Google |
+| LEG-06 | P3 | tak | Otwórz /kontakt/ | Przy polu wyboru jest „Wiem, że moje dane posłużą tylko do odpowiedzi…”, nie ma „Zgadzam się…” |
+| LEG-07 | P1 | tak | Sprawdź nagłówki odpowiedzi strony głównej | Są Strict-Transport-Security, X-Content-Type-Options: nosniff, X-Frame-Options: SAMEORIGIN, Referrer-Policy |
+| LEG-08 | P1 | tak | Otwórz adres strony przez http:// | Serwer przenosi na https:// (kod 301) |
+| LEG-09 | P1 | nie | Kup e-book (tryb testowy Stripe), otwórz link „Pobierz e-book” z maila w ciągu 14 dni | Przed listą plików pole zgody na dostarczenie od razu; bez zaznaczenia plik się nie pobiera; po zaznaczeniu PDF się pobiera i przychodzi mail z potwierdzeniem zgody i datą |
+| LEG-10 | P1 | nie | Ten sam zakup: otwórz link „Otwórz moje narzędzia” w nowej przeglądarce | Okno „Zanim otworzysz e-book” z polem zgody; „Nie teraz” nie dodaje e-booka; po zgodzie e-book trafia na konto |
+| LEG-11 | P2 | nie | Podaruj e-book z konta i otwórz mail u osoby obdarowanej | Na dole wiadomości jest informacja, skąd mamy jej adres, i link do polityki prywatności |
