@@ -23,7 +23,7 @@ public class RumianekSteps {
     public void firstStart() {
         browser.usePhone();
         browser.open("/aplikacja/");
-        app = browser.visible(By.partialLinkText("Zobacz demo Rumianka")).getAttribute("href");
+        app = browser.visible(By.cssSelector("a[href*='rumianek-demo']")).getAttribute("href");
         browser.open(app);
     }
 
